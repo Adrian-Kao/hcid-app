@@ -1,0 +1,370 @@
+/* Exploration and profile */
+.exp-home,
+.exp-slots,
+.exp-filter-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.exp-home {
+  gap: 24px;
+}
+.exp-search-link {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 12px 20px;
+  font-size: 14px;
+  line-height: 21px;
+}
+.exp-filters {
+  flex-wrap: wrap;
+}
+.exp-filters button {
+  background: var(--soft);
+  border-radius: 20px;
+  padding: 10px;
+}
+.exp-empty {
+  padding: 16px;
+}
+.exp-empty .row {
+  gap: 12px;
+  font-size: 14px;
+  line-height: 20px;
+}
+.exp-empty img {
+  width: 82.32px;
+  height: 72.089px;
+  object-fit: cover;
+}
+.exp-empty .btn {
+  flex: 1;
+}
+.exp-home + h3 {
+  font-size: 18px;
+  line-height: 27px;
+}
+.exp-list {
+  gap: 12px;
+}
+.exp-list .card {
+  padding: 16px;
+  gap: 8px;
+}
+.exp-query {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 15px;
+  line-height: 18px;
+  height: 44px;
+  width: 100%;
+  background: white;
+}
+.exp-chips {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.chip {
+  padding: 6px 10px;
+  line-height: 16px;
+  font-size: 13px;
+  color: var(--muted);
+  background: var(--soft);
+  border-radius: 8px;
+}
+.chip.active {
+  color: var(--accent);
+  background: var(--tint);
+  font-weight: 700;
+}
+.exp-list .exp-result {
+  position: relative;
+  gap: 4px;
+  padding-right: 64px;
+}
+.exp-result > b {
+  font-size: 16px;
+  line-height: 19px;
+}
+.exp-result > span:first-of-type {
+  font-size: 12px;
+  line-height: 14px;
+}
+.exp-result > span:last-child:not(.dis-row-info) {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  font-weight: 700;
+}
+.exp-count {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--primary);
+  color: white;
+  font-size: 12px;
+  line-height: 15px;
+  width: 21px;
+  height: 21px;
+  font-weight: 700;
+  flex: none;
+}
+.exp-note {
+  font-size: 12px;
+  line-height: 14.5px;
+}
+.exp-venue {
+  font-size: 13px;
+  line-height: 16px;
+}
+.exp-photo {
+  border-radius: 12px;
+  background: var(--soft);
+  height: 120px;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+}
+.exp-list .exp-rating {
+  gap: 6px;
+}
+.exp-rating b {
+  font-size: 15px;
+  line-height: 18px;
+}
+.exp-list .exp-course {
+  font-size: 14px;
+  line-height: 20px;
+}
+.exp-course-name {
+  font-size: 18px;
+  line-height: 22px;
+}
+.exp-course strong {
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 22px;
+  margin-left: auto;
+}
+.exp-help {
+  font-size: 12px;
+  line-height: 18px;
+  width: 22px;
+  height: 22px;
+  position: relative;
+  text-align: center;
+}
+.exp-help img {
+  position: absolute;
+  left: 2px;
+  top: 2px;
+}
+.exp-filter-box {
+  font-size: 14px;
+  line-height: 21px;
+  margin-bottom: 16px;
+}
+.exp-days button {
+  flex: 1;
+  text-align: center;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--muted);
+  border-radius: 10px;
+  padding: 8px 0;
+  background: #fff;
+}
+.exp-days button[aria-pressed='true'] {
+  background: var(--ink);
+  color: #fff;
+  font-weight: 700;
+}
+.exp-days button:disabled {
+  opacity: 0.5;
+}
+.exp-calendar-link {
+  font-size: 13px;
+  line-height: 16px;
+}
+.exp-slot {
+  border-radius: 12px;
+  background: white;
+  border: 1px solid var(--line);
+  min-height: 68px;
+  gap: 10px;
+  padding: 18px 16px;
+}
+.exp-slot.full {
+  background: #eef0ee;
+  border: none;
+}
+.exp-slot.chosen {
+  background: var(--tint);
+}
+.exp-slot:disabled,
+.exp-option:disabled {
+  opacity: 0.45;
+}
+.exp-slot b {
+  width: 114px;
+}
+.exp-slot span:first-of-type {
+  font-size: 14px;
+  line-height: 21px;
+  flex: 1;
+}
+.exp-updated {
+  text-align: center;
+}
+.exp-pair {
+  padding: 16px;
+  gap: 8px;
+  font-size: 15px;
+  line-height: 18px;
+}
+.exp-wait {
+  padding: 12px 16px;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 18px;
+  border-radius: 12px;
+}
+.exp-wait b {
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  align-self: flex-start;
+  padding: 9px 12px;
+}
+.exp-list .exp-calendar {
+  gap: 6px;
+  font-size: 13px;
+  line-height: 17px;
+}
+.exp-calendar .caption {
+  line-height: 14px;
+}
+.exp-calendar b {
+  font-size: 14px;
+}
+.exp-calendar button[aria-pressed='true'] > span {
+  color: var(--accent);
+  font-weight: 700;
+}
+.exp-alternatives {
+  padding: 24px;
+}
+.exp-handle {
+  width: 48px;
+  height: 4px;
+  background: var(--line);
+  border-radius: 2px;
+  align-self: center;
+}
+.exp-alternatives .row {
+  gap: 12px;
+}
+.exp-alternatives h2 {
+  font-size: 21px;
+  line-height: 32px;
+  flex: 1;
+}
+.exp-alternatives button.accent {
+  width: 36px;
+}
+.exp-alternatives > p:not(.small) {
+  font-size: 14px;
+  line-height: 21px;
+}
+.exp-alternatives .exp-option {
+  flex: 1;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  font-size: 14px;
+  line-height: 21px;
+}
+.exp-alternatives > .exp-option {
+  flex: auto;
+}
+.exp-option .exp-count {
+  margin-left: auto;
+}
+.exp-rule {
+  height: 1px;
+  background: var(--line);
+}
+.exp-list .exp-notification {
+  gap: 4px;
+  line-height: 18px;
+}
+.exp-notification span {
+  font-size: 12px;
+}
+.exp-notification p {
+  font-size: 13px;
+  line-height: 16px;
+}
+.exp-profile h1 {
+  font-size: 26px;
+  line-height: 31px;
+}
+.exp-profile .card,
+.exp-account .exp-personal {
+  gap: 6px;
+  font-size: 14px;
+  line-height: 17px;
+}
+.exp-profile .card > b,
+.exp-profile .card span:last-child,
+.exp-account .exp-personal {
+  font-size: 13px;
+  line-height: 16px;
+}
+.exp-profile h1 + .card .between {
+  font-size: 15px;
+  line-height: 18px;
+}
+.exp-account {
+  font-size: 14px;
+  line-height: 17px;
+}
+.exp-account .card:first-child > b {
+  font-size: 15px;
+  line-height: 18px;
+}
+@media (max-width: 380px) {
+  .exp-home h2 {
+    font-size: clamp(16px, 5.2vw, 20px);
+    text-wrap: balance;
+  }
+  .exp-filters {
+    gap: 5px;
+  }
+  .exp-filters button {
+    padding-inline: 7px;
+  }
+  .exp-slot b {
+    width: auto;
+  }
+  .exp-slot {
+    padding-inline: 12px;
+  }
+  .exp-chips .chip {
+    padding-inline: 6px;
+  }
+  .exp-result > span:first-of-type {
+    font-size: 11px;
+  }
+  .exp-alternatives {
+    padding: 18px;
+  }
+  .exp-alternatives h2 {
+    font-size: 18px;
+  }
+}

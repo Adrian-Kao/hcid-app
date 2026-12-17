@@ -1,0 +1,391 @@
+.pay-steps > span {
+  flex: 1;
+  height: 1px;
+  background: #5e666080;
+}
+.pay-leave,
+.pay-text {
+  font-size: 14px;
+  line-height: 21px;
+}
+.screen-content.pay-checkout {
+  padding-top: 16px;
+}
+.card.pay-wait {
+  padding: 12px 16px;
+  border-radius: 12px;
+  gap: 8px;
+}
+.pay-wait > span {
+  align-self: flex-start;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 8px 12px;
+}
+.pay-wait p {
+  font-size: 13px;
+  line-height: 16px;
+}
+.pay-hold {
+  padding: 12px;
+  gap: 16px;
+  border-radius: 16px;
+  background: #e8f2f9;
+  color: #2f5d8c;
+}
+@property --remaining-angle {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 360deg;
+}
+.pay-ring img:nth-child(2) {
+  mask-image: conic-gradient(black var(--remaining-angle), transparent 0);
+  transition: --remaining-angle 1s linear;
+}
+.pay-ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 92px;
+  height: 92px;
+  flex: none;
+  background: var(--paper);
+  border-radius: 50%;
+  font-size: 19px;
+  line-height: 29px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.pay-ring img {
+  position: absolute;
+  inset: 0;
+}
+.pay-hold h3 {
+  font-size: 17px;
+  line-height: 26px;
+  margin-bottom: 4px;
+}
+.card.pay-card {
+  padding: 16px;
+  gap: 8px;
+}
+.pay-card h2 {
+  flex-wrap: wrap;
+  row-gap: 0;
+}
+.pay-card h3 {
+  font-size: 18px;
+  line-height: 27px;
+}
+.pay-total {
+  font-size: 24px;
+  line-height: 36px;
+  font-weight: 700;
+}
+.pay-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--soft);
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.pay-breakdown strong {
+  color: var(--ink);
+}
+.pay-breakdown > :last-child {
+  font-size: 12px;
+  line-height: 16px;
+}
+.pay-heading {
+  align-items: flex-start;
+}
+.pay-method {
+  font-size: 14px;
+  line-height: 21px;
+  padding: 8px;
+  border-radius: 10px;
+}
+.pay-method span {
+  white-space: pre;
+}
+.pay-method[aria-pressed='true'] {
+  background: var(--soft);
+  font-weight: 700;
+}
+
+.layer-modal:has(.pay-modal) {
+  padding: 20px;
+}
+.layer-body.pay-modal {
+  padding: 24px;
+}
+.pay-modal h2 {
+  font-size: 22px;
+  line-height: 33px;
+}
+.pay-modal > img {
+  object-fit: cover;
+  align-self: flex-start;
+}
+.pay-blocked {
+  text-align: center;
+}
+.pay-blocked > :first-child {
+  align-self: center;
+}
+.pay-urgent {
+  color: var(--accent);
+  background: var(--tint);
+}
+.pay-hurry {
+  color: var(--accent);
+  font-size: 14px;
+}
+.pay-progress .coach-payment {
+  width: 100%;
+}
+.layer-body.pay-progress {
+  padding-inline: 16px;
+}
+.pay-banner > h1 {
+  white-space: nowrap;
+}
+.pay-checkout .pay-card {
+  gap: 7px;
+}
+.pay-failure {
+  background: #fbeaea;
+  border: 1px solid #b3301c;
+}
+.pay-failure h2 {
+  gap: 12px;
+  color: #b3301c;
+}
+.pay-failure > img {
+  width: 66px;
+  height: 64px;
+}
+.pay-failure p {
+  font-size: 17px;
+  line-height: 26px;
+}
+
+.pay-success,
+.pay-course {
+  gap: 12px;
+}
+.card.pay-course-info {
+  padding: 16px;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 20px;
+}
+.pay-course-info h3 {
+  font-size: 18px;
+  line-height: 22px;
+}
+.pay-course-info .pay-detail {
+  color: var(--muted);
+}
+.pay-course-info .muted {
+  white-space: nowrap;
+}
+.pay-level-button {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 18px;
+  background: url('/assets/a0167117611121d9.svg') no-repeat center;
+}
+.card.pay-course-fees {
+  padding: 16px;
+  gap: 6px;
+  font-size: 14px;
+  line-height: 20px;
+}
+.pay-course-fees strong {
+  font-size: 18px;
+}
+.pay-course-fees .small {
+  line-height: 16px;
+}
+.pay-course-fees > :last-child {
+  font-size: 12px;
+  line-height: 16px;
+}
+.pay-info.layer {
+  background: #00000040;
+  overflow-y: auto;
+  scrollbar-width: none;
+}
+.pay-info.layer[open] {
+  display: block;
+}
+.pay-dismiss {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.pay-dismiss:focus-visible {
+  outline-offset: -2px;
+}
+.pay-levels {
+  position: relative;
+  margin-left: min(19px, (100% - 302px) / 2);
+  margin-top: calc(140px + env(safe-area-inset-top));
+  background: url('/assets/cdd8310bcee0d0b2.svg') no-repeat;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 302px;
+  height: 217px;
+  padding: 31px 21px 18px;
+  font-size: 13px;
+  line-height: 19px;
+}
+.pay-levels > p {
+  line-height: 21px;
+}
+
+.pay-badge {
+  align-self: flex-start;
+  color: #1f6b4f;
+  background: #e1f1e8;
+  padding: 8px 20px 8px 16px;
+  font-size: 26px;
+  line-height: 39px;
+  border-radius: 999px;
+}
+.pay-banner > .pay-badge {
+  align-self: center;
+}
+.pay-banner > img {
+  width: 80px;
+  height: 75px;
+  object-fit: cover;
+}
+.pay-badge.pay-onsite {
+  background: #faf1d8;
+}
+.pay-onsite,
+.pay-due {
+  color: #9a6200;
+}
+.card.pay-receipt {
+  padding: 16px;
+}
+.pay-detail {
+  font-size: 14px;
+  line-height: 20px;
+}
+.pay-detail > img {
+  position: relative;
+  top: 1px;
+  flex: none;
+}
+.pay-range {
+  white-space: nowrap;
+}
+.pay-enrollment .pay-detail {
+  align-items: flex-start;
+}
+.pay-enrollment .pay-detail > img {
+  top: 3px;
+}
+.pay-enrollment .pay-detail:last-child {
+  align-items: center;
+}
+.pay-enrollment .pay-detail:last-child > img {
+  top: 1px;
+}
+.pay-copy {
+  border: 1px solid var(--line);
+  padding: 5px;
+  border-radius: 6px;
+}
+.pay-calendar {
+  flex: none;
+  margin-left: auto;
+  min-width: 87px;
+  color: var(--primary);
+  border: 1px solid;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+.pay-wide {
+  width: min(167px, 53%);
+}
+.card.pay-entry {
+  flex-direction: row;
+  gap: 20px;
+  padding: 20px 16px;
+  margin-top: 4px;
+  align-items: center;
+}
+.pay-entry p + p {
+  margin-top: 6px;
+}
+.pay-invite {
+  display: flex;
+  gap: 12px;
+}
+.pay-invite button {
+  flex: 1;
+  padding: 8px 12px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 20px;
+  min-height: 49px;
+  text-align: center;
+}
+.pay-toast {
+  position: absolute;
+  bottom: calc(60px + env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: calc(100% - 28px);
+  border-radius: 12px;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 14px 18px;
+  font-size: 14px;
+  line-height: 17px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+@media (max-width: 360px) {
+  .pay-toast {
+    padding-inline: 12px;
+    font-size: 13px;
+  }
+  .pay-wide {
+    width: auto;
+  }
+  .pay-badge {
+    font-size: 22px;
+  }
+  .pay-modal h2 {
+    font-size: 18px;
+  }
+  .pay-method {
+    padding-inline: 4px;
+  }
+  .card.pay-entry {
+    gap: 12px;
+  }
+}
